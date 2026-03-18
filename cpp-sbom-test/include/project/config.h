@@ -1,0 +1,2 @@
+#define PROJECT_VERSION "1.0.0"
+#define OPENSSL_VERSION_TEXT "OpenSSL 1.1.1"

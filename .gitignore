@@ -1,0 +1,10 @@
+# Claude internal files
+.claude/
+
+# Build artifacts
+cpp-sbom-builder/cpp-sbom-builder
+cpp-sbom-builder/cpp-sbom-builder.exe
+
+# SBOM output files
+cpp-sbom-builder/sbom.json
+cpp-sbom-builder/out.spdx.json

@@ -1,0 +1,1 @@
+LIBS = -lssl -lcrypto -lfmt

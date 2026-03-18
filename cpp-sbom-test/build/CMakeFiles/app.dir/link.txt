@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/app.dir/src/main.cpp.o  -o app  /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so /usr/lib/x86_64-linux-gnu/libfmt.a 
